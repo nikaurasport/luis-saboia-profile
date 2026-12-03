@@ -15,3 +15,8 @@ p,dt,dd,th,td{letter-spacing:.005em}
 .sofascore-table{margin-bottom:.2rem}
 @media(max-width:600px){.sofascore-table{display:block;overflow-x:auto;white-space:nowrap}.sofascore-table th,.sofascore-table td{padding:.55rem .65rem}}
 .heatmap{width:100%;margin:0;align-self:start}.heatmap img{display:block;width:100%;aspect-ratio:1.65;object-fit:cover;border:1px solid var(--line)}.heatmap figcaption{margin-top:.7rem;color:#bfd1c9;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase}.position-list{display:flex;gap:.5rem;margin:0 0 1.1rem}.position-list span{display:inline-flex;align-items:center;min-height:34px;padding:.45rem .7rem;border:1px solid var(--accent);border-radius:999px;color:var(--accent);font-size:.78rem;font-weight:800;letter-spacing:.08em}#playing-style .lead{margin-bottom:1.1rem}
+.playing-top .lead{font-size:clamp(1.6rem,2.4vw,2.5rem);line-height:1.12;letter-spacing:-.012em}
+.playing-details{margin-top:1.25rem}
+.playing-cta{margin-bottom:1.25rem}
+.playing-description{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1rem,3vw,3rem)}
+@media(max-width:600px){.playing-description{grid-template-columns:1fr}}
