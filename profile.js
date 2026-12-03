@@ -1,5 +1,4 @@
 const sections = [...document.querySelectorAll('main section')];
-const names = ['Home','Story','Profile','How he plays','Charts','Highlights','Career','Contacts'];
 const nav = document.querySelector('nav');
 function render(){
   const index = Math.max(0,sections.findIndex(s => '#'+s.id === location.hash));
@@ -16,7 +15,7 @@ function render(){
   }
   document.querySelector('output').textContent = (index+1)+' / '+sections.length;
   document.querySelectorAll('.progress i').forEach((dot,i) => dot.classList.toggle('active', i === index));
-  document.title = names[index]+' · Luis Saboia | AuraSport';
+  document.title = 'Luis Saboia | AuraSport';
   nav.children[index].scrollIntoView({block:'nearest',inline:'nearest'});
   window.scrollTo(0,0);
 }
